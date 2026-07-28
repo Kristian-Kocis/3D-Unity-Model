@@ -41,4 +41,4 @@ The project demonstrates 3D modelling, scene assembly, material setup and presen
 
 ### Unity scene
 
-![Unity scene](screenshots/unity-scene.png)
+![Unity scene](screenshots/unity-scene.jpg)
